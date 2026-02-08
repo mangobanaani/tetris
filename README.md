@@ -1,5 +1,7 @@
 # Tetris
 
+![Tetris screenshot](screenshot.png)
+
 A classic Tetris game built with React, TypeScript, and Vite. 
 
 by mangobanaani, 2026
